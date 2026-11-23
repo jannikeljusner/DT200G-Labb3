@@ -1,0 +1,12 @@
+/* =========================================
+   FÄRGVARIABLER 
+   :root gör att färgerna funkar i hela filen.
+   ========================================= */
+
+:root {
+  --bg-dark: #111c1e;
+  --bg-card: #1a2b2d;
+  --accent: #d99b52;
+  --text-light: #edf2f4;
+  --text-muted: #b0c4c9;
+}
