@@ -85,6 +85,38 @@ main h1 {
 }
 
 /* =========================================
+   REFLEKTIONSFRÅGOR (FAQ)
+   ========================================= */
+
+.faq-section h2 {
+  font-size: 1.75rem;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+/* Varje enskild utfällbar ruta */
+.faq-item {
+  background-color: #1a2b2d;
+  border: 1px solid #2c3e40;
+  border-radius: 0.5rem;
+  margin-bottom: 1rem;
+  padding: 1rem 1.25rem;
+}
+
+/* Rubriken man klickar på för att öppna/stänga */
+.faq-item summary {
+  font-weight: 600;
+  color: #d99b52;
+  cursor: pointer;
+}
+
+/* Själva svarstexten inuti rutan */
+.faq-item p {
+  margin-top: 0.75rem;
+  color: #edf2f4;
+}
+
+/* =========================================
    SIDFOT (FOOTER)
    ========================================= */
 
