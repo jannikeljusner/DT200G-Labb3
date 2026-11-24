@@ -171,6 +171,31 @@ main h1 {
   border-top: 1px solid #2c3e40;
 }
 
+/* Informationsrutan under videobakgrunden */
+.tech-info {
+  background-color: #1a2b2d;
+  border: 1px solid #2c3e40;
+  border-radius: 0.5rem;
+  padding: 1.5rem;
+}
+
+.tech-info h2 {
+  margin-bottom: 0.75rem;
+}
+
+.tech-info p {
+  margin-bottom: 0.75rem;
+}
+
+/* Accentfärg på länkar så de syns tydligt mot den mörka bakgrunden */
+.tech-info a {
+  color: #d99b52;
+  text-decoration: underline;
+}
+
+.tech-info a:hover {
+  color: #edf2f4;
+}
 /* =========================================
    MEDIA QUERIES (Desktop)
    ========================================= */
