@@ -4,6 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Laboration 3.2 – Rörlig Bakgrund</title>
+    <!-- Typsnitt från Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -13,6 +14,7 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
+    <!-- Sidhuvud med gemensam navigering mellan labb 3.1 och 3.2 -->
     <header class="site-header">
       <nav class="main-nav" aria-label="Huvudmeny">
         <a href="index.html">Labb 3.1 – Film</a>
@@ -21,24 +23,38 @@
     </header>
 
     <main>
+      <!-- Hero-sektion med loopande videobakgrund och text placerad ovanpå -->
       <section class="video-hero">
+        <!-- muted krävs för att autoplay ska fungera i webbläsare, playsinline hinrar helskärm i mobil -->
         <video class="bg-video" autoplay muted loop playsinline>
           <source src="video/bakgrund.mp4" type="video/mp4" />
           Din webbläsare stöder inte video-taggen.
         </video>
 
+        <!-- Textinnehåll som läggs i ett eget lager ovanpå videon -->
         <div class="hero-content">
           <h1>Laboration 3.2 – Videobakgrund</h1>
           <p>En lugn vinterscen som spelas upp automatiskt i bakgrunden.</p>
         </div>
       </section>
 
+      <!-- Beskrivning av optimering, teknik och källhänvisning -->
       <section class="tech-info">
         <h2>Om tekniken</h2>
         <p>Här beskrivs hur jag optimerade videon</p>
-        <p>Källa/guide: <a href=" https://developer.mozilla.org/en-US/docs/Web/HTML/Element/video" target="_blank" rel="noopener">MDN Web Docs – Video-elementet</a></p></p>
+        <p>
+          Källa/guide:
+          <a
+            href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/video"
+            target="_blank"
+            rel="noopener"
+            >MDN Web Docs – Video-elementet</a
+          >
+        </p>
       </section>
     </main>
+
+    <!-- Gemensam sidfot -->
     <footer class="site-footer">
       <p>Moment 3 – Grafisk teknik för webb</p>
     </footer>
