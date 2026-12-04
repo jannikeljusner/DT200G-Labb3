@@ -41,7 +41,31 @@
       <!-- Beskrivning av optimering, teknik och källhänvisning -->
       <section class="tech-info">
         <h2>Om tekniken</h2>
-        <p>Här beskrivs hur jag optimerade videon</p>
+        <p>
+          Videobakgrunden är filmad med en Panasonic GX80 på stativ för att få
+          en helt stadig och lugn bild utan skakningar. För att filen ska laddas
+          snabbt och fungera i så många webbläsare som möjligt har klippet
+          komprimerats i HandBrake till formatet MP4 med kodeken H.264 och
+          inställningen Web Optimized. Ljudspåret har tagits bort helt, och den
+          färdiga filstorleken landade på cirka 1,64 MB.
+        </p>
+        <p>
+          På webbsidan har videon infogats med HTML5-elementet
+          <code>&lt;video&gt;</code> tillsammans med attributen
+          <code>autoplay</code>, <code>muted</code>, <code>loop</code> och
+          <code>playsinline</code>. Attributet <code>muted</code> krävs för att
+          moderna webbläsare ska tillåta automatisk uppspelning, och
+          <code>playsinline</code> förhindrar att videon öppnas i helskärm på
+          mobila enheter.
+        </p>
+        <p>
+          Med hjälp av CSS är videon placerad i bakgrunden via
+          <code>position</code> och ett lägre <code>z-index</code>, samtidigt
+          som <code>object-fit: cover</code> ser till att den fyller hela ytan
+          utan att bli utdragen. Textinnehållet ligger i ett eget lager ovanpå
+          med högre <code>z-index</code> och en halvgenomskinlig bakgrund för
+          god läsbarhet.
+        </p>
         <p>
           Källa/guide:
           <a
