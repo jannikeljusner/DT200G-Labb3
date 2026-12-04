@@ -120,43 +120,78 @@ main h1 {
    VIDEOBAKGRUND (Labb 3.2)
    ========================================= */
 
-/* Behållaren som håller ihop både videon och texten ovanpå */
-.video-hero {
-  position: relative;
-  min-height: 22rem;
-  border-radius: 0.5rem;
-  overflow: hidden;
-  background-color: #1a2b2d;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  margin-bottom: 2.5rem;
-}
-
-/* Själva videon ligger absolut i bakgrunden och fyller hela rutan */
+/* Videon fastlåst bakom hela skärmen */
 .bg-video {
-  position: absolute;
-  top: 0;
-  left: 0;
+  position: fixed;
+  inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
-  z-index: 1;
+  z-index: -2;
 }
 
-/* Texten ligger ovanpå videon med en halvgenomskinlig mörk ruta för läsbarhet */
-.hero-content {
-  position: relative;
-  z-index: 2;
-  text-align: center;
-  padding: 1.2rem 2rem;
-  margin: 1rem;
-  background-color: #1a2b2d;
-  border-radius: 0.5rem;
+/* Svag mörk toning så texten är lättläst */
+.video-page::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(17, 28, 30, 0.6) 0%,
+    rgba(17, 28, 30, 0.25) 45%,
+    rgba(17, 28, 30, 0.75) 100%
+  );
+  z-index: -1;
+}
 
-  .hero-content h1 {
-    margin-bottom: 0.5rem;
-  }
+/* Transparent meny högst upp över videon */
+.video-page .site-header {
+  background-color: transparent;
+  border-bottom: none;
+}
+
+/* Första skärmen: ren och luftig rubrik rakt över videon */
+.video-page .hero-content {
+  min-height: 35vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+.video-page .hero-content h1 {
+  margin-bottom: 0.75rem;
+}
+
+/* Teknikrutan */
+.video-page .tech-info {
+  max-width: 65ch;
+  margin: 0 auto;
+  background-color: rgba(26, 43, 45, 0.72);
+  backdrop-filter: blur(6px);
+  border: 1px solid #2c3e40;
+  border-radius: 0.5rem;
+  padding: 2rem;
+}
+
+.tech-info p,
+.faq-item p {
+  max-width: 60ch;
+}
+
+/* Underrubriker */
+.tech-info h3 {
+  color: #d99b52;
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+  font-size: 1.15rem;
+}
+
+/* Sidfoten */
+.video-page .site-footer {
+  background-color: rgba(17, 28, 30, 0.75);
 }
 
 /* =========================================

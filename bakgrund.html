@@ -13,8 +13,14 @@
     />
     <link rel="stylesheet" href="style.css" />
   </head>
-  <body>
-    <!-- Sidhuvud med gemensam navigering mellan labb 3.1 och 3.2 -->
+  <body class="video-page">
+    <!-- Helskärmsvideo i bakgrunden för hela sidan -->
+    <video class="bg-video" autoplay muted loop playsinline>
+      <source src="video/bakgrund.mp4" type="video/mp4" />
+      Din webbläsare stöder inte video-taggen.
+    </video>
+
+    <!-- Sidhuvud med navigering mellan labb 3.1 och 3.2 -->
     <header class="site-header">
       <nav class="main-nav" aria-label="Huvudmeny">
         <a href="index.html">Labb 3.1 – Film</a>
@@ -22,50 +28,45 @@
       </nav>
     </header>
 
-    <main>
-      <!-- Hero-sektion med loopande videobakgrund och text placerad ovanpå -->
-      <section class="video-hero">
-        <!-- muted krävs för att autoplay ska fungera i webbläsare, playsinline hinrar helskärm i mobil -->
-        <video class="bg-video" autoplay muted loop playsinline>
-          <source src="video/bakgrund.mp4" type="video/mp4" />
-          Din webbläsare stöder inte video-taggen.
-        </video>
-
-        <!-- Textinnehåll som läggs i ett eget lager ovanpå videon -->
-        <div class="hero-content">
-          <h1>Laboration 3.2 – Videobakgrund</h1>
-          <p>En lugn vinterscen som spelas upp automatiskt i bakgrunden.</p>
-        </div>
+    <main class="video-main">
+      <!-- Ren rubrik över videon -->
+      <section class="hero-content">
+        <h1>Laboration 3.2 – Videobakgrund</h1>
       </section>
 
       <!-- Beskrivning av optimering, teknik och källhänvisning -->
       <section class="tech-info">
         <h2>Om tekniken</h2>
+
+        <h3>Filmning och optimering</h3>
         <p>
           Videobakgrunden är filmad med en Panasonic GX80 på stativ för att få
-          en helt stadig och lugn bild utan skakningar. För att filen ska laddas
+          en stadig och lugn bild utan skakningar. För att filen ska laddas
           snabbt och fungera i så många webbläsare som möjligt har klippet
           komprimerats i HandBrake till formatet MP4 med kodeken H.264 och
-          inställningen Web Optimized. Ljudspåret har tagits bort helt, och den
-          färdiga filstorleken landade på cirka 1,64 MB.
+          inställningen Web Optimized. Ljudspåret har tagits bort, och den
+          färdiga filstorleken landade på 1,64 MB.
         </p>
+
+        <h3>HTML och CSS</h3>
         <p>
-          På webbsidan har videon infogats med HTML5-elementet
+          På webbsidan har videon infogats med HTML-elementet
           <code>&lt;video&gt;</code> tillsammans med attributen
           <code>autoplay</code>, <code>muted</code>, <code>loop</code> och
           <code>playsinline</code>. Attributet <code>muted</code> krävs för att
           moderna webbläsare ska tillåta automatisk uppspelning, och
-          <code>playsinline</code> förhindrar att videon öppnas i helskärm på
+          <code>playsinline</code> stoppar att videon öppnas i helskärm på
           mobila enheter.
         </p>
         <p>
-          Med hjälp av CSS är videon placerad i bakgrunden via
-          <code>position</code> och ett lägre <code>z-index</code>, samtidigt
-          som <code>object-fit: cover</code> ser till att den fyller hela ytan
-          utan att bli utdragen. Textinnehållet ligger i ett eget lager ovanpå
-          med högre <code>z-index</code> och en halvgenomskinlig bakgrund för
-          god läsbarhet.
+          Med hjälp av CSS är videon fastlåst i bakgrunden med
+          <code>position: fixed</code> och ett lägre <code>z-index</code>,
+          samtidigt som <code>object-fit: cover</code> ser till att klippet
+          fyller hela skärmen utan att bli utdragen. Textinnehållet ligger i ett
+          eget lager ovanpå med halvgenomskinlig bakgrund för bra läsbarhet.
         </p>
+
+        <h3>Källa</h3>
         <p>
           Källa/guide:
           <a
