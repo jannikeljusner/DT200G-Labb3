@@ -71,17 +71,22 @@ main h1 {
   margin-bottom: 1.5rem;
 }
 
-/* Platshållare för YouTube-filmen. aspect-ratio håller 16:9 på alla skärmstorlekar */
-.video-placeholder {
+/* Behållare för YouTube-filmen. aspect-ratio håller 16:9 på alla skärmstorlekar */
+.video-container {
   width: 100%;
   aspect-ratio: 16 / 9;
-  background-color: #1a2b2d;
-  border: 2px dashed #d99b52;
+  background-color: #000;
+  border: 1px solid #2c3e40;
   border-radius: 0.5rem;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  overflow: hidden;
   margin-bottom: 2.5rem;
+}
+
+.video-container iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
 }
 
 /* =========================================
@@ -116,6 +121,15 @@ main h1 {
   color: #edf2f4;
 }
 
+.faq-item ul {
+  margin-top: 0.75rem;
+  padding-left: 1.25rem;
+  max-width: 60ch;
+}
+
+.faq-item li {
+  margin-bottom: 0.5rem;
+}
 /* =========================================
    VIDEOBAKGRUND (Labb 3.2)
    ========================================= */

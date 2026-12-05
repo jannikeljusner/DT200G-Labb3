@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Laboration 3.1 – Filma och redigera</title>
+    <title>Labb 3.1 – En vinterdag med Micco</title>
     <!-- Typsnitt från Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -25,9 +25,21 @@
     <main>
       <h1>Laboration 3.1 – Filma och redigera</h1>
 
-      <!-- Platshållare i 16:9-format där YouTube-filmen bäddas in -->
-      <div class="video-placeholder">
-        <p>Här kommer filmen</p>
+      <!-- Inbäddad YouTube-film i 16:9-format -->
+      <div class="video-container">
+        <iframe
+          src="https://youtu.be/aKtUMSocxTs"
+          title="En vinterdag med Micco"
+          allow="
+            accelerometer;
+            autoplay;
+            clipboard-write;
+            encrypted-media;
+            gyroscope;
+            picture-in-picture;
+          "
+          allowfullscreen
+        ></iframe>
       </div>
 
       <!-- Utfällbara reflektionsfrågor byggda med details/summary-taggar -->
@@ -36,19 +48,67 @@
 
         <details class="faq-item">
           <summary>Slutsatser</summary>
-          <p>Här skrivs sammanfattningen</p>
+          <p>
+            Att filma i både mörker och dagsljus gav en fin variation och en
+            tydlig berättelse över en hel vinterdag. Av elva råklipp valdes åtta
+            sekvenser ut för att få ett bra tempo och samtidigt hålla den totala
+            längden inom kravet på 55–60 sekunder (slutresultatet blev ca 59,7
+            sekunder inklusive försättsbladet).
+          </p>
+          <p>
+            Det som var mest utmanande under redigeringen var dels att balansera
+            ljudnivån mellan voice-over och bakgrundsmusik, och dels att
+            stillbilden till försättsbladet hade bildformatet 4:3 istället för
+            16:9 vilket först gav svarta kanter. Båda delarna gick att lösa
+            genom att höja röstspåret och använda funktionen "Fyll" i Clipchamp.
+            Till en annan gång hade jag planerat längden på varje klipp lite
+            noggrannare redan vid filmningen och testat mikrofonavståndet mer
+            innan skarp inspelning.
+          </p>
         </details>
 
         <details class="faq-item">
           <summary>Utrustning & Program</summary>
-          <p>Här skriver jag om kamera, mikrofon och redigeringsprogram</p>
+          <ul>
+            <li>
+              <strong>Kamera och objektiv:</strong> Panasonic GX80 med ett 25
+              mm-objektiv för både filmklipp och stillbild till försättsbladet.
+            </li>
+            <li>
+              <strong>Mikrofon:</strong> Thronmax M3 (inställd på
+              kardioid/hjärtprofil) för inspelning av voice-over.
+            </li>
+            <li>
+              <strong>Redigering:</strong> Clipchamp användes för att klippa
+              ihop sekvenserna, lägga till försättsblad, justera ljudnivåer,
+              lägga på lugn bakgrundsmusik samt exportera filmen i MP4-format.
+            </li>
+            <li>
+              <strong>Publicering och textning:</strong> YouTube och YouTube
+              Studio användes för att publicera filmen och skapa extern,
+              dynamisk textning på både svenska och engelska.
+            </li>
+          </ul>
         </details>
 
         <details class="faq-item">
           <summary>Tillgänglighet</summary>
           <p>
-            Här skriver jag om undertextning, ljudtolkning, syntolkning och fler
-            språk...
+            Filmen är anpassad för att vara tillgänglig på flera sätt: den har
+            extern, dynamisk textning på både svenska och engelska (som
+            användaren själv kan slå på, av eller anpassa), tydlig kontrast på
+            texten i försättsbladet samt låg volym på bakgrundsmusiken så att
+            talet hörs tydligt. I början av textningen finns även en kort
+            ljudtolkning som beskriver bakgrundsmusiken och fotstegen i snön.
+          </p>
+          <p>
+            För att göra filmen ännu mer tillgänglig för personer med
+            synnedsättning hade den kunnat kompletteras med syntolkning –
+            antingen som ett alternativt ljudspår eller en textbeskrivning på
+            webbsidan som förklarar vad som händer visuellt i klippen (till
+            exempel ljushalsbandet i mörkret och balansövningen inomhus). Om
+            filmen skulle användas i ett större sammanhang hade det också varit
+            bra att erbjuda textning på fler språk.
           </p>
         </details>
       </section>
