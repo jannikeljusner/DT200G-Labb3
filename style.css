@@ -1,6 +1,6 @@
-/* =========================================
-   GRUNDINSTÄLLNINGAR & TYPSNITT
-   ========================================= */
+/* =========================================================
+   1. GEMENSAMT (Labb 3.1 & Labb 3.2)
+   ========================================================= */
 
 /* Nollställer webbläsarens standardmarginaler och gör att padding räknas in i bredden */
 * {
@@ -20,17 +20,13 @@ body {
   flex-direction: column;
 }
 
-/* =========================================
-   SIDHUVUD & MENY (Mobilvy)
-   ========================================= */
-
+/* Sidhuvud & huvudmeny (Mobile first: staplade länkar) */
 .site-header {
   background-color: #1a2b2d;
   border-bottom: 1px solid #2c3e40;
   padding: 1rem 1.25rem;
 }
 
-/* Mobile first: menylänkarna staplas under varandra på små skärmar */
 .main-nav {
   display: flex;
   flex-direction: column;
@@ -47,18 +43,14 @@ body {
   transition: 0.3s;
 }
 
-/* Markerar vilken sida man är på och ger effekt vid hover */
+/* Markerar aktiv sida och ger effekt vid hover */
 .main-nav a:hover,
 .main-nav a.active {
   background-color: #d99b52;
   color: #111c1e;
 }
 
-/* =========================================
-   HUVUDINNEHÅLL
-   ========================================= */
-
-/* Maxbredd och auto-marginal centrerar innehållet. flex: 1 fyller ut tomrummet ner till footern */
+/* Huvudinnehåll: maxbredd, centrering och flex: 1 som trycker ner sidfoten */
 main {
   width: 100%;
   max-width: 60rem;
@@ -70,6 +62,19 @@ main {
 main h1 {
   margin-bottom: 1.5rem;
 }
+
+/* Gemensam sidfot */
+.site-footer {
+  text-align: center;
+  padding: 1.5rem 1.25rem;
+  color: #b0c4c9;
+  font-size: 0.9rem;
+  border-top: 1px solid #2c3e40;
+}
+
+/* =========================================================
+   2. LABB 3.1 – FILM & REFLEKTION (index.html)
+   ========================================================= */
 
 /* Behållare för YouTube-filmen. aspect-ratio håller 16:9 på alla skärmstorlekar */
 .video-container {
@@ -90,9 +95,11 @@ main h1 {
   display: block;
 }
 
-/* =========================================
-   REFLEKTIONSFRÅGOR (FAQ)
-   ========================================= */
+/* Utfällbara reflektionsfrågor (details/summary) */
+.faq-section {
+  max-width: 42rem;
+  margin: 0 auto;
+}
 
 .faq-section h2 {
   font-size: 1.75rem;
@@ -100,7 +107,6 @@ main h1 {
   text-align: center;
 }
 
-/* Varje enskild utfällbar ruta */
 .faq-item {
   background-color: #1a2b2d;
   border: 1px solid #2c3e40;
@@ -109,17 +115,16 @@ main h1 {
   padding: 1rem 1.25rem;
 }
 
-/* Rubriken man klickar på för att öppna/stänga */
 .faq-item summary {
   font-weight: 600;
   color: #d99b52;
   cursor: pointer;
 }
 
-/* Själva svarstexten inuti rutan */
 .faq-item p {
   margin-top: 0.75rem;
   color: #edf2f4;
+  max-width: 60ch;
 }
 
 .faq-item ul {
@@ -132,13 +137,9 @@ main h1 {
   margin-bottom: 0.5rem;
 }
 
-.faq-section {
-  max-width: 42rem;
-  margin: 0 auto;
-}
-/* =========================================
-   VIDEOBAKGRUND (Labb 3.2)
-   ========================================= */
+/* =========================================================
+   3. LABB 3.2 – VIDEOBAKGRUND (bakgrund.html)
+   ========================================================= */
 
 /* Videon fastlåst bakom hela skärmen */
 .bg-video {
@@ -150,7 +151,7 @@ main h1 {
   z-index: -2;
 }
 
-/* Svag mörk toning så texten är lättläst */
+/* Svag mörk toning över videon så texten blir lättläst */
 .video-page::before {
   content: "";
   position: fixed;
@@ -170,10 +171,8 @@ main h1 {
   border-bottom: none;
 }
 
-/* Första skärmen: ren och luftig rubrik rakt över videon */
+/* Rubrik rakt över videon */
 .video-page .hero-content {
-  padding: 1rem 1rem 2rem;
-  text-align: center;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -186,8 +185,8 @@ main h1 {
   margin-bottom: 0;
 }
 
-/* Teknikrutan */
-.video-page .tech-info {
+/* Halvgenomskinlig teknikruta ovanpå videobakgrunden */
+.tech-info {
   max-width: 65ch;
   margin: 0 auto;
   background-color: rgba(26, 43, 45, 0.72);
@@ -197,12 +196,10 @@ main h1 {
   padding: 2rem;
 }
 
-.tech-info p,
-.faq-item p {
-  max-width: 60ch;
+.tech-info h2 {
+  margin-bottom: 0.75rem;
 }
 
-/* Underrubriker */
 .tech-info h3 {
   color: #d99b52;
   margin-top: 1.5rem;
@@ -210,40 +207,11 @@ main h1 {
   font-size: 1.15rem;
 }
 
-/* Sidfoten */
-.video-page .site-footer {
-  background-color: rgba(17, 28, 30, 0.75);
-}
-
-/* =========================================
-   SIDFOT (FOOTER)
-   ========================================= */
-
-.site-footer {
-  text-align: center;
-  padding: 1.5rem 1.25rem;
-  color: #b0c4c9;
-  font-size: 0.9rem;
-  border-top: 1px solid #2c3e40;
-}
-
-/* Informationsrutan under videobakgrunden */
-.tech-info {
-  background-color: #1a2b2d;
-  border: 1px solid #2c3e40;
-  border-radius: 0.5rem;
-  padding: 1.5rem;
-}
-
-.tech-info h2 {
-  margin-bottom: 0.75rem;
-}
-
 .tech-info p {
   margin-bottom: 0.75rem;
+  max-width: 60ch;
 }
 
-/* Accentfärg på länkar så de syns tydligt mot den mörka bakgrunden */
 .tech-info a {
   color: #d99b52;
   text-decoration: underline;
@@ -252,9 +220,15 @@ main h1 {
 .tech-info a:hover {
   color: #edf2f4;
 }
-/* =========================================
-   MEDIA QUERIES (Desktop)
-   ========================================= */
+
+/* Halvgenomskinlig sidfot på videosidan */
+.video-page .site-footer {
+  background-color: rgba(17, 28, 30, 0.75);
+}
+
+/* =========================================================
+   4. MEDIA QUERIES (Desktop – Gemensamt)
+   ========================================================= */
 
 /* På större skärmar läggs menyn vågrätt och huvudinnehållet får mer luft */
 @media (min-width: 768px) {
